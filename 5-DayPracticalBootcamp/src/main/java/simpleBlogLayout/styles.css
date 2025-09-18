@@ -1,0 +1,142 @@
+/* CSS Variables */
+:root {
+  --primary-color: #0077cc;
+  --secondary-color: #005fa3;
+  --font-color: #333;
+  --bg-color: #f9f9f9;
+  --card-bg: #fff;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: var(--font-color);
+  background-color: var(--bg-color);
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: var(--card-bg);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Main Blog Layout */
+.blog-container {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+/* Articles Section */
+.articles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+article {
+  background: var(--card-bg);
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+article img {
+  width: 100%;
+  height: auto;
+}
+
+article h2 {
+  font-size: 1.5rem;
+  margin: 1rem;
+}
+
+article h2 a {
+  text-decoration: none;
+  color: var(--primary-color);
+}
+
+article h2 a:hover {
+  text-decoration: underline;
+}
+
+article .meta {
+  font-size: 0.9rem;
+  color: #666;
+  margin: 0 1rem 0.5rem 1rem;
+}
+
+article .excerpt {
+  font-size: 1rem;
+  margin: 0 1rem 1rem 1rem;
+}
+
+/* Sidebar */
+.sidebar {
+  background: var(--card-bg);
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.sidebar h3 {
+  margin-bottom: 1rem;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  margin-bottom: 0.5rem;
+}
+
+.sidebar ul li a {
+  text-decoration: none;
+  color: var(--secondary-color);
+}
+
+.sidebar ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: var(--card-bg);
+  margin-top: 2rem;
+  box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+}
+
+.pagination a {
+  text-decoration: none;
+  margin: 0 1rem;
+  color: var(--primary-color);
+  font-weight: bold;
+}
+
+.pagination a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .blog-container {
+    grid-template-columns: 1fr;
+  }
+
+  .articles {
+    grid-template-columns: 1fr;
+  }
+}

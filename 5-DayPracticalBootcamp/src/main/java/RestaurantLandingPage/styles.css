@@ -1,0 +1,171 @@
+/* CSS Variables */
+:root {
+  --primary-color: #d63447;
+  --secondary-color: #b52b3a;
+  --font-color: #333;
+  --bg-color: #fff;
+  --btn-text-color: #fff;
+  --font-size-large: 2.5rem;
+  --font-size-medium: 1.2rem;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: var(--font-color);
+  background-color: var(--bg-color);
+  line-height: 1.6;
+}
+
+/* Sticky Navigation */
+.sticky-nav {
+  position: sticky;
+  top: 0;
+  background: #fff;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  z-index: 100;
+}
+
+.sticky-nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  list-style: none;
+}
+
+.sticky-nav ul li a {
+  text-decoration: none;
+  color: var(--font-color);
+  font-weight: 500;
+  padding-bottom: 2px;
+  transition: border-bottom 0.3s ease;
+}
+
+.sticky-nav ul li a:hover {
+  border-bottom: 2px solid var(--primary-color);
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  text-align: center;
+}
+
+.hero img {
+  width: 100%;
+  height: auto;
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+}
+
+.hero-text h1 {
+  font-size: var(--font-size-large);
+  margin-bottom: 0.5rem;
+}
+
+.hero-text p {
+  font-size: var(--font-size-medium);
+}
+
+/* Menu Highlights */
+.menu-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  padding: 3rem 2rem;
+}
+
+.menu-highlights .card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  text-align: center;
+  padding: 1rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.menu-highlights .card img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.menu-highlights .card h3 {
+  margin-bottom: 0.5rem;
+}
+
+.menu-highlights .card p {
+  font-size: 0.95rem;
+}
+
+/* Restaurant Info */
+.restaurant-info {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 3rem 2rem;
+  gap: 2rem;
+}
+
+.hours dl dt {
+  font-weight: bold;
+}
+
+.map-placeholder {
+  width: 300px;
+  height: 200px;
+  border: 2px dashed #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+
+/* Reservation Button */
+.btn--primary {
+  display: inline-block;
+  padding: 1rem 2rem;
+  margin: 2rem auto;
+  background: var(--primary-color);
+  color: var(--btn-text-color);
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: background 0.3s ease;
+}
+
+.btn--primary:hover,
+.btn--primary:focus {
+  background: var(--secondary-color);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .menu-highlights {
+    grid-template-columns: 1fr;
+  }
+  .restaurant-info {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Print Media: Hide Images */
+@media print {
+  img {
+    display: none;
+  }
+}
