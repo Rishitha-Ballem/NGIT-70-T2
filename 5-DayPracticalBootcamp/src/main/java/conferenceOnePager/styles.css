@@ -1,4 +1,4 @@
-/* CSS Variables */
+
 :root {
   --primary-color: #0077cc;
   --secondary-color: #005fa3;
@@ -9,7 +9,7 @@
   --font-size-medium: 1.2rem;
 }
 
-/* Reset */
+
 * {
   margin: 0;
   padding: 0;
@@ -23,7 +23,7 @@ body {
   line-height: 1.6;
 }
 
-/* Skip link */
+
 .skip-link {
   position: absolute;
   top: -40px;
@@ -38,7 +38,7 @@ body {
   top: 0;
 }
 
-/* Header */
+
 header {
   text-align: center;
   padding: 2rem 1rem;
@@ -56,7 +56,7 @@ header p {
   color: #666;
 }
 
-/* Agenda Section */
+
 .agenda {
   padding: 2rem;
 }
@@ -76,7 +76,7 @@ header p {
   padding-left: 1rem;
 }
 
-/* Speakers Section */
+
 .speakers {
   padding: 2rem;
 }
@@ -108,7 +108,7 @@ header p {
   margin-bottom: 0.5rem;
 }
 
-/* Venue Section */
+
 .venue {
   padding: 2rem;
   text-align: center;
@@ -129,7 +129,7 @@ header p {
   justify-content: center;
 }
 
-/* Responsive */
+
 @media (max-width: 480px) {
   .agenda-grid {
     grid-template-columns: 1fr;

@@ -1,4 +1,4 @@
-/* CSS Variables */
+
 :root {
   --primary-color: #0077cc;
   --secondary-color: #005fa3;
@@ -7,7 +7,7 @@
   --card-bg: #fff;
 }
 
-/* Reset */
+
 * {
   margin: 0;
   padding: 0;
@@ -21,7 +21,7 @@ body {
   line-height: 1.6;
 }
 
-/* Header */
+
 header {
   text-align: center;
   padding: 2rem 1rem;
@@ -33,7 +33,7 @@ header h1 {
   font-size: 2.5rem;
 }
 
-/* Mission Section */
+
 .mission {
   text-align: center;
   padding: 2rem;
@@ -44,7 +44,7 @@ header h1 {
   margin-bottom: 1rem;
 }
 
-/* Team Section */
+
 .team {
   padding: 2rem;
   text-align: center;
@@ -81,7 +81,7 @@ header h1 {
   margin-bottom: 0.5rem;
 }
 
-/* Timeline Section */
+
 .timeline {
   padding: 2rem;
   text-align: center;
@@ -112,7 +112,7 @@ header h1 {
   color: var(--primary-color);
 }
 
-/* Footer */
+
 footer {
   text-align: center;
   padding: 2rem 1rem;

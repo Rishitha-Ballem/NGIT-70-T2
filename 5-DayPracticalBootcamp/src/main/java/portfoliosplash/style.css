@@ -1,4 +1,4 @@
-/* CSS Variables */
+
 :root {
   --primary-color: #0077cc;
   --secondary-color: #005fa3;
@@ -9,7 +9,7 @@
   --font-size-medium: 1.2rem;
 }
 
-/* Reset */
+
 * {
   margin: 0;
   padding: 0;
@@ -23,7 +23,7 @@ body {
   line-height: 1.6;
 }
 
-/* Header */
+
 header {
   display: flex;
   justify-content: space-between;
@@ -50,7 +50,7 @@ nav ul li a {
   font-weight: 500;
 }
 
-/* Hero Section */
+
 .hero {
   display: flex;
   justify-content: space-between;
@@ -101,7 +101,7 @@ nav ul li a {
   box-shadow: 0 4px 8px rgba(0,0,0,0.2);
 }
 
-/* Responsive */
+
 @media (max-width: 480px) {
   .hero {
     flex-direction: column;
@@ -113,7 +113,7 @@ nav ul li a {
   }
 }
 
-/* Footer */
+
 footer {
   text-align: center;
   padding: 1rem;

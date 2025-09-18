@@ -1,4 +1,4 @@
-/* CSS Variables */
+
 :root {
   --primary-color: #d63447;
   --secondary-color: #b52b3a;
@@ -9,7 +9,7 @@
   --font-size-medium: 1.2rem;
 }
 
-/* Reset */
+
 * {
   margin: 0;
   padding: 0;
@@ -23,7 +23,7 @@ body {
   line-height: 1.6;
 }
 
-/* Sticky Navigation */
+
 .sticky-nav {
   position: sticky;
   top: 0;
@@ -52,7 +52,7 @@ body {
   border-bottom: 2px solid var(--primary-color);
 }
 
-/* Hero Section */
+
 .hero {
   position: relative;
   text-align: center;
@@ -134,7 +134,7 @@ body {
   margin-top: 0.5rem;
 }
 
-/* Reservation Button */
+
 .btn--primary {
   display: inline-block;
   padding: 1rem 2rem;
@@ -152,7 +152,7 @@ body {
   background: var(--secondary-color);
 }
 
-/* Responsive */
+
 @media (max-width: 768px) {
   .menu-highlights {
     grid-template-columns: 1fr;
@@ -163,7 +163,7 @@ body {
   }
 }
 
-/* Print Media: Hide Images */
+
 @media print {
   img {
     display: none;
