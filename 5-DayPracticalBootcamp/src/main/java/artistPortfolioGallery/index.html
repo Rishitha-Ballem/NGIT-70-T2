@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artist Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Jane Doe Art</h1>
+</header>
+
+
+<nav class="filter-bar" aria-label="Gallery Categories">
+    <button class="filter-btn" aria-pressed="true" data-category="all">All</button>
+    <button class="filter-btn" aria-pressed="false" data-category="painting">Painting</button>
+    <button class="filter-btn" aria-pressed="false" data-category="photography">Photography</button>
+    <button class="filter-btn" aria-pressed="false" data-category="digital">Digital</button>
+</nav>
+
+
+<section class="gallery">
+    <figure class="gallery-item" data-category="painting">
+        <img src="painting1.jpg" alt="Sunset landscape painting">
+        <figcaption>Sunset Landscape</figcaption>
+    </figure>
+    <figure class="gallery-item" data-category="photography">
+        <img src="photo1.jpg" alt="Black and white portrait">
+        <figcaption>Portrait in Black & White</figcaption>
+    </figure>
+    <figure class="gallery-item" data-category="digital">
+        <img src="digital1.jpg" alt="Digital abstract art">
+        <figcaption>Abstract Digital Art</figcaption>
+    </figure>
+    <figure class="gallery-item" data-category="painting">
+        <img src="painting2.jpg" alt="Mountain painting">
+        <figcaption>Mountain Vista</figcaption>
+    </figure>
+    <figure class="gallery-item" data-category="photography">
+        <img src="photo2.jpg" alt="Nature photograph with river">
+        <figcaption>River in Forest</figcaption>
+    </figure>
+    <figure class="gallery-item" data-category="digital">
+        <img src="digital2.jpg" alt="Futuristic digital city">
+        <figcaption>Futuristic Cityscape</figcaption>
+    </figure>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

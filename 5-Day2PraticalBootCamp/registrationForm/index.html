@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Registration Form</title>
+    <style>
+        body {
+          font-family: Arial, sans-serif;
+          margin: 20px;
+          line-height: 1.6;
+        }
+        form {
+          max-width: 400px;
+          margin: auto;
+          padding: 20px;
+          border: 1px solid #ddd;
+          border-radius: 8px;
+          background: #f9f9f9;
+        }
+        label {
+          display: block;
+          margin-top: 12px;
+          font-weight: bold;
+        }
+        input, select, button {
+          width: 100%;
+          padding: 8px;
+          margin-top: 4px;
+          border: 1px solid #ccc;
+          border-radius: 4px;
+        }
+        small {
+          display: block;
+          margin-top: 2px;
+          color: #555;
+          font-size: 0.9em;
+        }
+        input:invalid, select:invalid {
+          border: 2px solid red;
+        }
+        button {
+          margin-top: 20px;
+          background: #007bff;
+          color: white;
+          border: none;
+          cursor: pointer;
+          font-size: 1em;
+        }
+        button:hover {
+          background: #0056b3;
+        }
+        fieldset {
+          margin-top: 16px;
+          padding: 12px;
+          border: 1px solid #aaa;
+          border-radius: 6px;
+        }
+        legend {
+          font-weight: bold;
+          padding: 0 6px;
+        }
+    </style>
+</head>
+<body>
+
+<form>
+
+    <label for="fullname">Full Name:</label>
+    <input type="text" id="fullname" name="fullname" required
+           aria-describedby="name-help">
+    <small id="name-help">Enter your first and last name.</small>
+
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required
+           aria-describedby="email-help">
+    <small id="email-help">We’ll use this email to contact you.</small>
+
+
+    <label for="phone">Phone Number:</label>
+    <input type="tel" id="phone" name="phone" required
+           aria-describedby="phone-help"
+           pattern="[0-9]{10}">
+    <small id="phone-help">Enter a 10-digit phone number without spaces.</small>
+
+
+    <fieldset>
+        <legend>Course Selection</legend>
+        <label for="course">Choose a course:</label>
+        <select id="course" name="course" required aria-describedby="course-help">
+            <option value="" disabled selected>Select a course</option>
+            <option value="java">Java Programming</option>
+            <option value="webdev">Web Development</option>
+            <option value="datasci">Data Science</option>
+        </select>
+        <small id="course-help">Select the course you want to register for.</small>
+    </fieldset>
+
+
+    <button type="submit">Register</button>
+</form>
+
+</body>
+</html>
